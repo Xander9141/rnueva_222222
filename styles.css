@@ -1,0 +1,121 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  color: #333;
+  position: relative;
+  overflow-x: hidden;
+  min-height: 100vh;
+  background: #fff;
+}
+
+/* Fondo difuminado */
+.background-preview {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  overflow: hidden;
+}
+
+.background-preview img {
+  width: 100%;
+  height: 100vh;
+  object-fit: cover;
+  filter: blur(8px) brightness(0.6);
+}
+
+/* Banda diagonal tipo reina */
+.banda-reina {
+  position: absolute;
+  top: 40%;
+  left: -50px;
+  width: 150%;
+  background-color: #814e9b;
+  transform: rotate(-20deg);
+  z-index: 2;
+  text-align: center;
+  padding: 20px 0;
+  color: white;
+  font-size: 2rem;
+  font-weight: bold;
+  letter-spacing: 2px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.4);
+}
+
+/* Contenido */
+.contenido {
+  position: relative;
+  z-index: 3;
+  text-align: center;
+  padding-top: 5rem;
+  padding-bottom: 4rem;
+  max-width: 600px;
+  margin: 0 auto;
+  color: #fff;
+}
+
+.logo {
+  height: 60px;
+  margin-bottom: 1rem;
+}
+
+h1 {
+  font-size: 2.2rem;
+  margin-bottom: 1rem;
+}
+
+p {
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+}
+
+.suscripcion {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.suscripcion input {
+  padding: 10px;
+  font-size: 1rem;
+  width: 250px;
+  border: none;
+  border-radius: 5px;
+}
+
+.suscripcion button {
+  background-color: #55c57a;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.suscripcion button:hover {
+  background-color: #449c5e;
+}
+
+footer {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  text-align: center;
+  background: #814e9b;
+  color: white;
+  padding: 1rem;
+  z-index: 1;
+}
+
+  background: #814e9b;
+  color: white;
+  padding: 1.5rem;
+  margin-top: 30px;
+}
